@@ -1,0 +1,10 @@
+# Entorno virtual de Python
+.venv/
+
+# Caché de Python
+__pycache__/
+*.pyc
+
+# Salidas de transcripción
+*_transcripcion.txt
+resultado.txt
