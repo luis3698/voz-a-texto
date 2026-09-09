@@ -10,16 +10,16 @@ Iniciar Voz a Texto.bat
 
 ## Opción 2 — Desde PowerShell o CMD
 
-Abre una terminal en la carpeta del proyecto (`F:\claude code\voz a texto`) y ejecuta:
-
-```powershell
-& "F:\claude code\voz a texto\.venv\Scripts\python.exe" "F:\claude code\voz a texto\voz_a_texto.py"
-```
-
-O si ya estás dentro de la carpeta:
+Abre una terminal **en la carpeta del proyecto** y ejecuta:
 
 ```powershell
 .venv\Scripts\python.exe voz_a_texto.py
+```
+
+Si prefieres lanzarlo desde otra ubicación, indica la ruta completa:
+
+```powershell
+& "C:\ruta\al\proyecto\.venv\Scripts\python.exe" "C:\ruta\al\proyecto\voz_a_texto.py"
 ```
 
 ## Opción 3 — Sin ventana (línea de comandos)
