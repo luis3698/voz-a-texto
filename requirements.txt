@@ -1,7 +1,7 @@
 faster-whisper>=1.0.0
 speechbrain>=1.0.0
 torch>=2.1.0
-torchaudio>=2.1.0
+torchaudio>=2.11.1
 scikit-learn>=1.3.0
 numpy
 deep-translator>=1.11.4
